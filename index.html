@@ -1,13 +1,47 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>myproject</title>
+    <!-- Мета-теги для SEO -->
+    <meta name="description" content="Мини-сайт, созданный в рамках учебной практики по верстке и деплою" />
+    <meta name="keywords" content="верстка, html, css, js, фронтенд" />
+    <meta property="og:title" content="Мой первый мини-сайт" />
+    <meta name="twitter:card" content="summary" />
+    <title>Мой мини-сайт | Практика 11</title>
   </head>
   <body>
-    <div id="app"></div>
+    <header class="header">
+      <h1>Мой первый мини-сайт</h1>
+      <p>Создан для практической работы №11 (Деплой)</p>
+    </header>
+
+    <main class="content">
+      <section class="about">
+        <h2>О проекте</h2>
+        <p>Этот сайт был собран с помощью сборщика Vite, оптимизирован и опубликован на Netlify и Vercel.</p>
+        <p>Все картинки имеют атрибут <code>alt</code> и ленивую загрузку <code>loading="lazy"</code>.</p>
+      </section>
+
+      <section class="gallery">
+        <h2>Галерея</h2>
+        <!-- Не забудь положить картинку photo.jpg в папку public! -->
+        <img src="picture.png" alt="Пейзаж для демонстрации загрузки" loading="lazy" class="main-img" />
+      </section>
+
+      <section class="interactive">
+        <h2>Проверка интерактивных элементов</h2>
+        <p>Нажмите на кнопку, чтобы проверить работу JavaScript:</p>
+        <button id="actionBtn">Нажми меня</button>
+        <p id="resultText" style="color: green; font-weight: bold; margin-top: 10px;"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2024. Студентка Кристина. Все права защищены.</p>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
